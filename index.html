@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập CRUD </title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        
+        
+        .post-card {
+            border: 1px solid #ddd; padding: 15px; margin-bottom: 20px; border-radius: 8px;
+            background-color: #fff;
+        }
+        
+        
+        .post-deleted {
+            text-decoration: line-through;
+            opacity: 0.6;
+            background-color: #f9f9f9;
+        }
+
+        
+        .comment-section {
+            margin-top: 10px; padding-top: 10px; border-top: 1px dashed #ccc; margin-left: 20px;
+        }
+        .comment-item {
+            background-color: #f1f1f1; padding: 5px 10px; margin-bottom: 5px; border-radius: 4px; font-size: 0.9em;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+
+        /* Form styles */
+        input[type="text"] { padding: 8px; width: 60%; margin-right: 5px; }
+        button { cursor: pointer; padding: 8px 12px; }
+        .btn-soft-del { background-color: #ffc107; border: none; color: #000; }
+        .btn-hard-del { background-color: #dc3545; border: none; color: white; }
+        .btn-edit { background-color: #17a2b8; border: none; color: white; }
+    </style>
+</head>
+<body>
+
+    <h1>Quản lý Post & Comment</h1>
+
+    <div style="margin-bottom: 30px; background: #e9ecef; padding: 20px; border-radius: 8px;">
+        <h3>Thêm Post Mới</h3>
+        <input type="text" id="newPostTitle" placeholder="Nhập tiêu đề bài viết...">
+        <button onclick="handleCreatePost()" style="background: #28a745; color: white; border: none;">Thêm Mới</button>
+    </div>
+
+    <div id="app">Loading...</div>
+
+    <script src="./main.js"></script>
+</body>
+</html>

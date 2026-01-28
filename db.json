@@ -1,0 +1,64 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Bài viết mẫu 1",
+      "views": 100,
+      "isDeleted": true
+    },
+    {
+      "id": "2",
+      "title": "Bài viết đã bị xóa mềm",
+      "views": 200,
+      "isDeleted": true
+    },
+    {
+      "id": "3",
+      "title": "con chim xanh",
+      "views": 0,
+      "isDeleted": false
+    },
+    {
+      "id": "4",
+      "title": "con chim đen",
+      "views": 0,
+      "isDeleted": false
+    },
+    {
+      "id": "5",
+      "title": "con chim đỏ",
+      "views": 0,
+      "isDeleted": false
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "Bình luận mẫu 1",
+      "postId": "1"
+    },
+    {
+      "id": "3",
+      "text": "helo",
+      "postId": "1"
+    },
+    {
+      "id": "4",
+      "text": "haaallla",
+      "postId": "3"
+    },
+    {
+      "id": "6",
+      "text": "hella'",
+      "postId": "5"
+    },
+    {
+      "id": "7",
+      "text": "chao",
+      "postId": "5"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
